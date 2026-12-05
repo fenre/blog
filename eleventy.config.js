@@ -121,6 +121,7 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({
     "content/assets": "assets",
+    "content/favicon.ico": "favicon.ico",
   });
 
   for (const ext of ["jpg", "jpeg", "png", "gif", "webp"]) {

@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.5.2 — 2026-12-05
+
+### Added
+
+- **Favicon** — `content/favicon.ico` (16×16), det samme ikonet som fsudmann.com hadde på Blogger, hentet tilbake fra Wayback Machine (arkivert 21.3.2025). Kopieres til `/favicon.ico` og lenkes fra `base.njk`.
+
+Build: `npm run build` (unchanged).
+
 ## 1.5.1 — 2026-07-14
 
 ### Changed
