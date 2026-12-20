@@ -7,7 +7,6 @@ layout: layouts/base.njk
 {% set posts = collections.postsSortedEn if loc == 'en' else collections.postsSortedNo %}
 
 <section class="hero" aria-labelledby="hero-name">
-  <p class="hero__eyebrow">{{ t.heroEyebrow }}</p>
   <h1 class="hero__name" id="hero-name">{{ metadata.author }}</h1>
   <p class="hero__lead">{{ t.heroLead }}</p>
   <ul class="hero__links">
@@ -21,7 +20,6 @@ layout: layouts/base.njk
 <section class="section" id="{{ 'projects' if loc == 'en' else 'prosjekter' }}" aria-labelledby="projects-heading">
   <header class="section__header">
     <h2 class="section__title" id="projects-heading">{{ t.projectsHeading }}</h2>
-    <p class="section__lead">{{ t.projectsLead }}</p>
   </header>
   <div class="project-grid">
     {% for p in projects %}
@@ -45,7 +43,6 @@ layout: layouts/base.njk
 <section class="section" id="{{ 'blog' if loc == 'en' else 'blogg' }}" aria-labelledby="blog-heading">
   <header class="section__header">
     <h2 class="section__title" id="blog-heading">{{ t.blogHeading }}</h2>
-    <p class="section__lead">{{ t.blogLead }}</p>
   </header>
   {% set articles = posts | articlesOnly %}
   {% if articles.length %}
@@ -66,7 +63,6 @@ layout: layouts/base.njk
 <section class="section" id="{{ 'recipes' if loc == 'en' else 'oppskrifter' }}" aria-labelledby="recipes-heading">
   <header class="section__header">
     <h2 class="section__title" id="recipes-heading">{{ t.recipesHeading }}</h2>
-    <p class="section__lead">{{ t.recipesLead }}</p>
   </header>
   <div class="recipe-grid h-feed">
     {% for post in posts | recipesOnly %}
