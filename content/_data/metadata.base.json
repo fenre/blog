@@ -8,6 +8,11 @@
   "locale": "nb_NO",
   "social": [
     {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/fsudmann/",
+      "icon": "linkedin"
+    },
+    {
       "name": "GitHub",
       "url": "https://github.com/fenre",
       "icon": "github"

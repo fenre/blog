@@ -6,9 +6,9 @@ All notable changes to this project are documented here. Versions follow the sit
 
 ### Changed
 
-- **Ny forside og nytt design.** Forsiden presenterer Fredrik (navn, kort intro, lenker til GitHub, X og RSS) og har tre seksjoner: **Prosjekter** (kort for Splunk Use Case Library, Nakatomi Plaza: Vault Heist og Agent Skills, med lenker til side, spill og kildekode), **Blogg** (innlegg som ikke er oppskrifter; viser en melding når det ikke finnes noen) og **Oppskrifter** (rutenett med bilder). Moderne stil med Inter og Source Serif 4, lys og mørk modus etter systemvalg, klebrig toppmeny med ankerlenker og ny bunntekst med merknad om varemerker.
+- **Ny forside og nytt design.** Forsiden presenterer Fredrik (navn, kort intro, lenker til LinkedIn, GitHub, X og RSS) og har tre seksjoner: **Prosjekter** (kort for Splunk Use Case Library, Nakatomi Plaza: Vault Heist og Agent Skills, med lenker til side, spill og kildekode), **Blogg** (innlegg som ikke er oppskrifter; viser en melding når det ikke finnes noen) og **Oppskrifter** (rutenett med bilder). Moderne stil med Inter og Source Serif 4, lys og mørk modus etter systemvalg, klebrig toppmeny med ankerlenker og ny bunntekst med merknad om varemerker.
 - **Språkvelgeren** viser flagget til språket du bytter til (Storbritannia på norske sider, Norge på engelske), sammen med navnet på språket. Inline SVG, så de ser like ut overalt (emoji-flagg vises ikke på Windows).
-- **JSON-LD** på forsiden oppgir utgiveren som `Person` med `sameAs` til GitHub og X. Ny meta-beskrivelse på begge språk.
+- **JSON-LD** på forsiden oppgir utgiveren som `Person` med `sameAs` til LinkedIn, GitHub og X. Ny meta-beskrivelse på begge språk.
 
 ### Added
 
