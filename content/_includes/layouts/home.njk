@@ -1,41 +1,84 @@
 ---
 layout: layouts/base.njk
 ---
+{% from "partials/icons.njk" import icon %}
 {% set loc = locale | default('no') %}
 {% set t = i18n[loc] %}
-<section class="blogger-feed h-feed" aria-labelledby="feed-heading">
-  <h1 id="feed-heading" class="blogger-feed__heading p-name">{% if loc == 'en' %}{{ i18n.en.homeHeading }}{% else %}{{ i18n.no.homeHeading }}{% endif %}</h1>
-{% if loc == 'en' %}
-{% for post in collections.postsSortedEn %}
-  <article class="post-card{% if post.data.firstOgImagePath %} post-card--with-thumb{% endif %} h-entry">
-    {% if post.data.firstOgImagePath %}
-    <a class="post-card__thumb-link" href="{{ post.url | url }}" tabindex="-1" aria-hidden="true">
-      <img class="post-card__thumb" src="{{ post.data.firstOgImagePath | url }}" alt="" width="320" height="200" loading="lazy" decoding="async">
-    </a>
-    {% endif %}
-    <div class="post-card__body">
-      <h2 class="post-card__title"><a class="u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></h2>
-      <p class="post-card__meta"><time class="dt-published" datetime="{{ post.date | isoDate }}">{{ post.date | localeDate('en') }}</time></p>
-      <p class="post-card__snippet">{{ post.templateContent | excerpt(260) }}</p>
-      <p class="post-card__footer"><a class="post-card__read-more" href="{{ post.url | url }}">{{ t.readMore }}</a></p>
-    </div>
-  </article>
-{% endfor %}
-{% else %}
-{% for post in collections.postsSortedNo %}
-  <article class="post-card{% if post.data.firstOgImagePath %} post-card--with-thumb{% endif %} h-entry">
-    {% if post.data.firstOgImagePath %}
-    <a class="post-card__thumb-link" href="{{ post.url | url }}" tabindex="-1" aria-hidden="true">
-      <img class="post-card__thumb" src="{{ post.data.firstOgImagePath | url }}" alt="" width="320" height="200" loading="lazy" decoding="async">
-    </a>
-    {% endif %}
-    <div class="post-card__body">
-      <h2 class="post-card__title"><a class="u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></h2>
-      <p class="post-card__meta"><time class="dt-published" datetime="{{ post.date | isoDate }}">{{ post.date | localeDate('no') }}</time></p>
-      <p class="post-card__snippet">{{ post.templateContent | excerpt(260) }}</p>
-      <p class="post-card__footer"><a class="post-card__read-more" href="{{ post.url | url }}">{{ t.readMore }}</a></p>
-    </div>
-  </article>
-{% endfor %}
-{% endif %}
+{% set posts = collections.postsSortedEn if loc == 'en' else collections.postsSortedNo %}
+
+<section class="hero" aria-labelledby="hero-name">
+  <p class="hero__eyebrow">{{ t.heroEyebrow }}</p>
+  <h1 class="hero__name" id="hero-name">{{ metadata.author }}</h1>
+  <p class="hero__lead">{{ t.heroLead }}</p>
+  <ul class="hero__links">
+    {% for s in metadata.social %}
+    <li><a class="chip" href="{{ s.url }}" rel="me">{{ icon(s.icon, "chip__icon") }}<span>{{ s.name }}</span></a></li>
+    {% endfor %}
+    <li><a class="chip" href="{{ ('/en/feed.xml' if loc == 'en' else '/feed.xml') | url }}">{{ icon("rss", "chip__icon") }}<span>RSS</span></a></li>
+  </ul>
+</section>
+
+<section class="section" id="{{ 'projects' if loc == 'en' else 'prosjekter' }}" aria-labelledby="projects-heading">
+  <header class="section__header">
+    <h2 class="section__title" id="projects-heading">{{ t.projectsHeading }}</h2>
+    <p class="section__lead">{{ t.projectsLead }}</p>
+  </header>
+  <div class="project-grid">
+    {% for p in projects %}
+    {% set pt = p[loc] %}
+    <article class="project project--{{ p.accent }}">
+      <div class="project__badge">{{ icon(p.icon, "project__icon") }}</div>
+      <p class="project__kicker">{{ pt.kicker }}</p>
+      <h3 class="project__name"><a href="{{ p.links[0].url }}">{{ p.name }}</a></h3>
+      <p class="project__text">{{ pt.text }}</p>
+      <p class="project__links">
+        {% for l in p.links %}
+        {% set label = t.linkSite if l.kind == 'site' else (t.linkPlay if l.kind == 'play' else t.linkCode) %}
+        <a class="project__link{% if loop.first %} project__link--primary{% endif %}" href="{{ l.url }}">{% if l.kind == 'code' %}{{ icon("github", "project__link-icon") }}{% endif %}{{ label }}{% if l.kind != 'code' %}{{ icon("arrow", "project__link-icon") }}{% endif %}</a>
+        {% endfor %}
+      </p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" id="{{ 'blog' if loc == 'en' else 'blogg' }}" aria-labelledby="blog-heading">
+  <header class="section__header">
+    <h2 class="section__title" id="blog-heading">{{ t.blogHeading }}</h2>
+    <p class="section__lead">{{ t.blogLead }}</p>
+  </header>
+  {% set articles = posts | articlesOnly %}
+  {% if articles.length %}
+  <div class="article-list">
+    {% for post in articles %}
+    <article class="article h-entry">
+      <p class="article__meta"><time class="dt-published" datetime="{{ post.date | isoDate }}">{{ post.date | localeDate(loc) }}</time></p>
+      <h3 class="article__title"><a class="u-url p-name" href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
+      <p class="article__snippet">{{ post.templateContent | excerpt(200) }}</p>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="empty">{{ t.blogEmpty }}</p>
+  {% endif %}
+</section>
+
+<section class="section" id="{{ 'recipes' if loc == 'en' else 'oppskrifter' }}" aria-labelledby="recipes-heading">
+  <header class="section__header">
+    <h2 class="section__title" id="recipes-heading">{{ t.recipesHeading }}</h2>
+    <p class="section__lead">{{ t.recipesLead }}</p>
+  </header>
+  <div class="recipe-grid h-feed">
+    {% for post in posts | recipesOnly %}
+    <article class="recipe h-entry">
+      <a class="recipe__link u-url" href="{{ post.url | url }}">
+        <span class="recipe__media">{% if post.data.firstOgImagePath %}<img class="recipe__img" src="{{ post.data.firstOgImagePath | url }}" alt="" width="400" height="260" loading="lazy" decoding="async">{% endif %}</span>
+        <span class="recipe__body">
+          <span class="recipe__title p-name">{{ post.data.title }}</span>
+          <span class="recipe__meta">{{ post.data.categories | recipeTags | join(" · ") }}</span>
+        </span>
+      </a>
+    </article>
+    {% endfor %}
+  </div>
 </section>

@@ -42,6 +42,21 @@ export default function (eleventyConfig) {
     String(value || "").replace(/\/$/, ""),
   );
 
+  const RECIPE_CATEGORIES = ["Oppskrift", "Recipe"];
+  const GENERIC_CATEGORIES = ["Oppskrift", "Recipe", "Mat", "Food"];
+  eleventyConfig.addFilter("isRecipe", (categories) =>
+    Array.isArray(categories) && categories.some((c) => RECIPE_CATEGORIES.includes(c)),
+  );
+  eleventyConfig.addFilter("recipesOnly", (posts) =>
+    (posts || []).filter((p) => (p.data.categories || []).some((c) => RECIPE_CATEGORIES.includes(c))),
+  );
+  eleventyConfig.addFilter("articlesOnly", (posts) =>
+    (posts || []).filter((p) => !(p.data.categories || []).some((c) => RECIPE_CATEGORIES.includes(c))),
+  );
+  eleventyConfig.addFilter("recipeTags", (categories) =>
+    (Array.isArray(categories) ? categories : []).filter((c) => !GENERIC_CATEGORIES.includes(c)),
+  );
+
   eleventyConfig.addFilter("hasTag", (tags, name) => {
     if (!tags || !name) return false;
     if (Array.isArray(tags)) return tags.includes(name);

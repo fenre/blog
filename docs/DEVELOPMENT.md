@@ -27,6 +27,8 @@ See [GITHUB_PAGES.md](GITHUB_PAGES.md) for Pages settings and troubleshooting.
 | `content/index.md` | Norwegian home (uses `layouts/home.njk`); default language **nb**. |
 | `content/en/index.md` | English home at **`/en/`**. |
 | `content/_data/i18n.json` | UI strings for **no** / **en** (nav, footer, language switch labels). |
+| `content/_data/projects.json` | Projects shown on the home page: name, icon, accent colour, Norwegian and English text, and links (`site`, `play`, `code`). Add a project here; no template change needed. |
+| `content/_includes/partials/` | Inline SVG: language-switch flags and `icons.njk` (project, GitHub, X, RSS icons). |
 | `content/posts/<slug>/index.md` | **Norwegian** post body and front matter; URL `/posts/<slug>/`. |
 | `content/posts/<slug>/index.en.md` | **English** translation; URL `/en/posts/<slug>/`. |
 | `content/posts/<slug>/images/` | Images for that post; Markdown uses relative paths like `images/foo.jpg`. |
@@ -38,7 +40,7 @@ See [GITHUB_PAGES.md](GITHUB_PAGES.md) for Pages settings and troubleshooting.
 | `scripts/export_blogger_fsudmann.py` | Fetches Blogger Atom feed for `www.fsudmann.com`, writes/updates posts and images. |
 | `requirements.txt` | Python dependencies for the export script. |
 | `_site/` | **Generated** — do not edit; created by `npm run build`. Gitignored. |
-| `content/_data/metadata.base.json` | Default site-wide values (`siteUrl`, `title`, `description`, `author`, `locale`). Loaded by `metadata.js`. |
+| `content/_data/metadata.base.json` | Default site-wide values (`siteUrl`, `title`, `description`, `author`, `locale`, `social` links used in the hero, footer and JSON-LD `sameAs`). Loaded by `metadata.js`. |
 | `content/_data/metadata.js` | Exposes `metadata` to templates; **`siteUrl` can be overridden with env `SITE_URL`** (used by GitHub Actions for Pages). |
 | `content/feed.xml.njk`, `content/en/feed.xml.njk`, `sitemap.xml.njk`, `robots.txt.njk`, `llms.txt.njk` | RSS (nb + en), sitemap, robots, llms.txt. |
 

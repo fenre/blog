@@ -1,0 +1,55 @@
+[
+  {
+    "id": "use-case-library",
+    "name": "Splunk Use Case Library",
+    "icon": "catalog",
+    "accent": "violet",
+    "no": {
+      "kicker": "Katalog · åpen kildekode",
+      "text": "En åpen katalog over overvåkings-use caser for Splunk, ordnet etter teknologiområde. Hver use case har SPL, forklaring på vanlig språk og hva den krever av data. Søkbart dashbord og et maskinlesbart API."
+    },
+    "en": {
+      "kicker": "Catalogue · open source",
+      "text": "An open catalogue of monitoring use cases for Splunk, organised by technology domain. Each use case comes with SPL, a plain-language explanation and the data it needs. Searchable dashboard and a machine-readable API."
+    },
+    "links": [
+      { "kind": "site", "url": "https://fenre.github.io/splunk-monitoring-use-cases/" },
+      { "kind": "code", "url": "https://github.com/fenre/splunk-monitoring-use-cases" }
+    ]
+  },
+  {
+    "id": "escape-room",
+    "name": "Nakatomi Plaza: Vault Heist",
+    "icon": "vault",
+    "accent": "amber",
+    "no": {
+      "kicker": "Spill · Splunk escape room",
+      "text": "Et «omvendt» escape room med Die Hard-tema: lagene bryter seg inn i hvelvet ved å løse oppgaver med SPL mot syntetiske logger. Fem akter, sju segl, spilles med fysisk hvelvmodell eller helt digitalt."
+    },
+    "en": {
+      "kicker": "Game · Splunk escape room",
+      "text": "An inverse escape room with a Die Hard theme: teams break into the vault by solving challenges with SPL against synthetic logs. Five acts, seven seals, played with a physical vault model or fully on screen."
+    },
+    "links": [
+      { "kind": "play", "url": "https://fenre.github.io/splunk-escape-room/game.html" },
+      { "kind": "code", "url": "https://github.com/fenre/splunk-escape-room" }
+    ]
+  },
+  {
+    "id": "skills",
+    "name": "Agent Skills",
+    "icon": "spark",
+    "accent": "teal",
+    "no": {
+      "kicker": "AI · agent skills",
+      "text": "Skills for AI-agenter som Claude Code og Cursor: oppsett og feilsøking av Splunk, Cisco-integrasjoner, observability og mer. Hver skill er en egen mappe med instruksjoner, referanser og skript. Bygger delvis på splunk-cisco-skills av @chambear2809."
+    },
+    "en": {
+      "kicker": "AI · agent skills",
+      "text": "Skills for AI agents such as Claude Code and Cursor: setting up and troubleshooting Splunk, Cisco integrations, observability and more. Each skill is its own folder with instructions, references and scripts. Partly built on splunk-cisco-skills by @chambear2809."
+    },
+    "links": [
+      { "kind": "code", "url": "https://github.com/fenre/skills" }
+    ]
+  }
+]
