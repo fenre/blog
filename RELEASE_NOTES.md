@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.7.0 — 2026-12-20
+
+### Added
+
+- **Bilde på hvert prosjektkort.** Skjermbilde av katalogens dashbord, startskjermen til Vault Heist, og en enkel illustrasjon av mappestrukturen i skills-repoet. WebP, 800×500, i `content/assets/projects/`. Feltet `image` i `projects.json`, med alt-tekst på begge språk (`imageAlt`). Kort uten bilde viser ikonet som før.
+
+Build: `npm run build` (unchanged).
+
 ## 1.6.1 — 2026-12-20
 
 ### Changed
