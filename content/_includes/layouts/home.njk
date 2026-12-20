@@ -25,7 +25,7 @@ layout: layouts/base.njk
     {% for p in projects %}
     {% set pt = p[loc] %}
     <article class="project project--{{ p.accent }}">
-      <div class="project__badge">{{ icon(p.icon, "project__icon") }}</div>
+      {% if p.image %}<a class="project__media" href="{{ p.links[0].url }}" tabindex="-1" aria-hidden="true"><img class="project__img" src="{{ p.image | url }}" alt="{{ pt.imageAlt }}" width="800" height="500" loading="lazy" decoding="async"></a>{% else %}<div class="project__badge">{{ icon(p.icon, "project__icon") }}</div>{% endif %}
       <p class="project__kicker">{{ pt.kicker }}</p>
       <h3 class="project__name"><a href="{{ p.links[0].url }}">{{ p.name }}</a></h3>
       <p class="project__text">{{ pt.text }}</p>
