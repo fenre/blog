@@ -7,12 +7,12 @@
     "no": {
       "kicker": "Katalog",
       "text": "En åpen katalog med overvåkings-use caser for Splunk, ordnet etter teknologiområde, med SPL og forklaring.",
-      "imageAlt": "Illustrasjon: et rutenett av use caser under et forstørrelsesglass"
+      "imageAlt": "Skjermbilde av katalogens dashbord"
     },
     "en": {
       "kicker": "Catalogue",
       "text": "An open catalogue of monitoring use cases for Splunk, organised by technology area, with SPL and explanations.",
-      "imageAlt": "Illustration: a grid of use cases under a magnifying glass"
+      "imageAlt": "Screenshot of the catalogue dashboard"
     },
     "links": [
       {
@@ -24,7 +24,7 @@
         "url": "https://github.com/fenre/splunk-monitoring-use-cases"
       }
     ],
-    "image": "/assets/projects/use-case-library.svg"
+    "image": "/assets/projects/use-case-library.webp"
   },
   {
     "id": "escape-room",
@@ -34,12 +34,12 @@
     "no": {
       "kicker": "Spill",
       "text": "Et escape room med Die Hard-tema, der oppgavene løses med SPL mot syntetiske logger.",
-      "imageAlt": "Illustrasjon: en hvelvdør foran Nakatomi-tårnet, med seks av sju segl tent"
+      "imageAlt": "Startskjermen til Nakatomi Plaza: Vault Heist"
     },
     "en": {
       "kicker": "Game",
       "text": "An escape room with a Die Hard theme, where the puzzles are solved with SPL against synthetic logs.",
-      "imageAlt": "Illustration: a vault door in front of the Nakatomi tower, six of seven seals lit"
+      "imageAlt": "Title screen of Nakatomi Plaza: Vault Heist"
     },
     "links": [
       {
@@ -51,7 +51,7 @@
         "url": "https://github.com/fenre/splunk-escape-room"
       }
     ],
-    "image": "/assets/projects/escape-room.svg"
+    "image": "/assets/projects/escape-room.webp"
   },
   {
     "id": "skills",
@@ -61,12 +61,12 @@
     "no": {
       "kicker": "AI-agenter",
       "text": "Skills for AI-agenter som Claude Code og Cursor, mest om Splunk og Cisco. Bygger delvis på splunk-cisco-skills av @chambear2809.",
-      "imageAlt": "Illustrasjon: en agent i midten koblet til seks skill-moduler"
+      "imageAlt": "Mappestrukturen i skills-repoet"
     },
     "en": {
       "kicker": "AI agents",
       "text": "Skills for AI agents such as Claude Code and Cursor, mostly about Splunk and Cisco. Partly built on splunk-cisco-skills by @chambear2809.",
-      "imageAlt": "Illustration: an agent in the middle connected to six skill modules"
+      "imageAlt": "Folder structure of the skills repository"
     },
     "links": [
       {
@@ -74,6 +74,6 @@
         "url": "https://github.com/fenre/skills"
       }
     ],
-    "image": "/assets/projects/skills.svg"
+    "image": "/assets/projects/skills.webp"
   }
 ]

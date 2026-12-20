@@ -6,7 +6,7 @@ All notable changes to this project are documented here. Versions follow the sit
 
 ### Added
 
-- **Illustrasjon på hvert prosjektkort.** Egne SVG-illustrasjoner i samme stil (mørk bakgrunn, tynne linjer, én farge per prosjekt): rutenett av use caser under et forstørrelsesglass for katalogen, hvelvdør med sju segl foran Nakatomi-tårnet for Vault Heist, og en agent koblet til skill-moduler for Agent Skills. Ligger i `content/assets/projects/` og genereres av `scripts/project-illustrations.py`. Feltet `image` i `projects.json` har alt-tekst på begge språk (`imageAlt`). Kort uten bilde viser ikonet som før.
+- **Bilde på hvert prosjektkort.** Skjermbilde av katalogens dashbord, startskjermen til Vault Heist, og en enkel illustrasjon av mappestrukturen i skills-repoet. WebP, 800×500, i `content/assets/projects/`. Feltet `image` i `projects.json`, med alt-tekst på begge språk (`imageAlt`). Kort uten bilde viser ikonet som før.
 
 Build: `npm run build` (unchanged).
 
