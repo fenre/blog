@@ -92,6 +92,9 @@ body {
 }
 
 .lang-switch__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   font-weight: 600;
   color: var(--blogger-link);
   text-decoration: none;
@@ -99,6 +102,13 @@ body {
   border: 1px solid var(--blogger-border);
   border-radius: 2px;
   background: var(--blogger-paper);
+}
+
+.lang-switch__flag {
+  display: block;
+  flex-shrink: 0;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
 }
 
 .lang-switch__link:hover {

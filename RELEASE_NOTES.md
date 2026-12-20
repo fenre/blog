@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.6.0 — 2026-12-20
+
+### Changed
+
+- **Språkvelgeren** i toppen viser nå flagget til språket du bytter til (Storbritannia på norske sider, Norge på engelske), sammen med navnet på språket. Flaggene er inline SVG i `content/_includes/partials/`, så de ser like ut på alle plattformer (emoji-flagg vises ikke på Windows). Lenken har `title` og `lang`, og flagget er skjult for skjermlesere.
+
+Build: `npm run build` (unchanged).
+
 ## 1.5.2 — 2026-12-05
 
 ### Added

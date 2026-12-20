@@ -59,7 +59,7 @@
     <div class="site-header__right">
       {% if alternateUrl %}
       <p class="lang-switch" role="navigation" aria-label="Language">
-        <a class="lang-switch__link" href="{{ alternateUrl | url }}" hreflang="{% if loc == 'no' %}en{% else %}nb{% endif %}">{{ t.switchTo }}</a>
+        <a class="lang-switch__link" href="{{ alternateUrl | url }}" hreflang="{% if loc == 'no' %}en{% else %}nb{% endif %}" lang="{% if loc == 'no' %}en{% else %}nb{% endif %}" title="{{ t.switchTitle }}">{% if loc == 'no' %}{% include "partials/flag-gb.svg.njk" %}{% else %}{% include "partials/flag-no.svg.njk" %}{% endif %}<span class="lang-switch__label">{{ t.switchTo }}</span></a>
       </p>
       {% endif %}
       <nav class="site-nav" aria-label="Primary"><a href="{% if loc == 'no' %}{{ '/' | url }}{% else %}{{ '/en/' | url }}{% endif %}">{{ t.navPosts }}</a> · <a href="https://hhogh.no/">{{ t.navBrew }}</a> · <a href="{{ feedPath | url }}">{{ t.navRss }}</a> · <a href="{{ '/llms.txt' | url }}">{{ t.navLlms }}</a></nav>

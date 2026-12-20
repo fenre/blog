@@ -10,7 +10,8 @@
     "siteDescription": "Personlig blogg med oppskrifter og matnotater — statisk arkiv av innlegg opprinnelig publisert på Blogger.",
     "metaPostFallback": "Oppskrifter og matnotater fra",
     "readMore": "Les mer",
-    "skipToMain": "Hopp til innhold"
+    "skipToMain": "Hopp til innhold",
+    "switchTitle": "Read this page in English"
   },
   "en": {
     "navPosts": "Posts",
@@ -23,6 +24,7 @@
     "siteDescription": "Personal blog with recipes and food notes — static archive of posts originally published on Blogger.",
     "metaPostFallback": "Recipes and food notes from",
     "readMore": "Read more",
-    "skipToMain": "Skip to main content"
+    "skipToMain": "Skip to main content",
+    "switchTitle": "Les denne siden på norsk"
   }
 }
