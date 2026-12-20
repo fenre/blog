@@ -1,5 +1,5 @@
 ---
 layout: layouts/home.njk
 title: Hjem
-description: Personlig blogg med oppskrifter og matnotater — arkiv migrert fra Blogger, også som HTML og RSS.
+description: "Fredrik Lima Sudmann: Splunk, observability og sikkerhet. Åpne prosjekter, fagartikler og oppskrifter."
 ---

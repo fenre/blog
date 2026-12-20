@@ -1,6 +1,6 @@
 ---
 layout: layouts/home.njk
 title: Home
-description: Personal blog with recipes and food notes — static archive of posts originally published on Blogger.
+description: "Fredrik Lima Sudmann: Splunk, observability and security. Open-source projects, articles and recipes."
 permalink: /en/index.html
 ---

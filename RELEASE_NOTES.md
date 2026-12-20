@@ -6,7 +6,13 @@ All notable changes to this project are documented here. Versions follow the sit
 
 ### Changed
 
-- **Språkvelgeren** i toppen viser nå flagget til språket du bytter til (Storbritannia på norske sider, Norge på engelske), sammen med navnet på språket. Flaggene er inline SVG i `content/_includes/partials/`, så de ser like ut på alle plattformer (emoji-flagg vises ikke på Windows). Lenken har `title` og `lang`, og flagget er skjult for skjermlesere.
+- **Ny forside og nytt design.** Forsiden presenterer Fredrik (navn, kort intro, lenker til GitHub, X og RSS) og har tre seksjoner: **Prosjekter** (kort for Splunk Use Case Library, Nakatomi Plaza: Vault Heist og Agent Skills, med lenker til side, spill og kildekode), **Blogg** (innlegg som ikke er oppskrifter; viser en melding når det ikke finnes noen) og **Oppskrifter** (rutenett med bilder). Moderne stil med Inter og Source Serif 4, lys og mørk modus etter systemvalg, klebrig toppmeny med ankerlenker og ny bunntekst med merknad om varemerker.
+- **Språkvelgeren** viser flagget til språket du bytter til (Storbritannia på norske sider, Norge på engelske), sammen med navnet på språket. Inline SVG, så de ser like ut overalt (emoji-flagg vises ikke på Windows).
+- **JSON-LD** på forsiden oppgir utgiveren som `Person` med `sameAs` til GitHub og X. Ny meta-beskrivelse på begge språk.
+
+### Added
+
+- `content/_data/projects.json`, `content/_includes/partials/icons.njk`, filtrene `recipesOnly`, `articlesOnly`, `isRecipe` og `recipeTags` i `eleventy.config.js`.
 
 Build: `npm run build` (unchanged).
 

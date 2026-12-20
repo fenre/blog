@@ -28,9 +28,10 @@ export default {
         description: data.metadata?.descriptionEn || data.metadata?.description,
         inLanguage: "en",
         publisher: {
-          "@type": "Organization",
-          name: data.metadata?.title,
+          "@type": "Person",
+          name: data.metadata?.author,
           url: base,
+          sameAs: (data.metadata?.social || []).map((s) => s.url),
         },
       };
     },

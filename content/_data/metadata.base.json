@@ -1,9 +1,21 @@
 {
   "siteUrl": "https://www.fsudmann.com",
   "title": "Fredrik Lima Sudmann",
-  "description": "Personlig blogg med oppskrifter og matnotater — statisk arkiv av innlegg opprinnelig publisert på Blogger.",
-  "descriptionEn": "Personal blog with recipes and food notes — static archive of posts originally published on Blogger.",
+  "description": "Fredrik Lima Sudmann: Splunk, observability og sikkerhet. Åpne prosjekter, fagartikler og oppskrifter.",
+  "descriptionEn": "Fredrik Lima Sudmann: Splunk, observability and security. Open-source projects, articles and recipes.",
   "author": "Fredrik Lima Sudmann",
   "language": "nb",
-  "locale": "nb_NO"
+  "locale": "nb_NO",
+  "social": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/fenre",
+      "icon": "github"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/fsudmann",
+      "icon": "x"
+    }
+  ]
 }
