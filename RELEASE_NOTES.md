@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.6.1 — 2026-12-20
+
+### Changed
+
+- **Roligere forside.** Mindre navn og ingen «Hei, jeg er», ingen fargeglød bak toppen, kortere og mer nøktern intro. Lenkene til LinkedIn, GitHub, X og RSS er vanlige tekstlenker. Prosjektkortene er nøytrale (grå ikon, ingen farger på knappene, ingen løft ved hover), med kortere beskrivelser. Seksjonene har ingen undertekster. Oppskriftskortene løfter eller zoomer ikke lenger.
+
+Build: `npm run build` (unchanged).
+
 ## 1.6.0 — 2026-12-20
 
 ### Changed
