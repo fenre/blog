@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.8.2 — 2026-12-21
+
+### Changed
+
+- **Mer farge.** Bakgrunnen har grønn tone og svake fargeflekker (grønn, turkis, lime). Mørkt tema er dyp skoggrønn i stedet for blå. Navnet i toppen og overskriften i heroen har fargeovergang. Heroen har et større, sakte bevegelig nordlys og et prikkmønster. Seksjonsoverskriftene har et lite fargemerke. Prosjektkortene er tonet i sin egen farge og gløder ved hover; hovedknappene har fargeovergang. Oppskriftene har varm oransje tone. Bunnteksten er et grønt felt. Animasjonen stopper ved `prefers-reduced-motion`.
+
+Build: `npm run build` (unchanged).
+
 ## 1.8.1 — 2026-12-21
 
 ### Changed

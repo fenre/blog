@@ -2,15 +2,15 @@
 
 :root {
   color-scheme: light dark;
-  --bg: #f7f7fb;
-  --bg-soft: #eef0f7;
+  --bg: #f3f8f4;
+  --bg-soft: #e6f1ea;
   --paper: #ffffff;
-  --fg: #12141c;
-  --muted: #5b6172;
-  --line: #e3e5ee;
+  --fg: #0c1a13;
+  --muted: #4f6358;
+  --line: #d8e7dd;
   --accent: #16a34a;
   --accent-ink: #15803d;
-  --accent-soft: #e8f7ee;
+  --accent-soft: #dcf5e5;
   --shadow: 0 1px 2px rgba(16, 20, 40, 0.05), 0 8px 24px rgba(16, 20, 40, 0.06);
   --shadow-hover: 0 2px 4px rgba(16, 20, 40, 0.06), 0 18px 40px rgba(16, 20, 40, 0.12);
   --radius: 16px;
@@ -18,28 +18,31 @@
   --font-read: "Source Serif 4", Georgia, "Times New Roman", serif;
   --max: 1120px;
   --green: #16a34a;
-  --violet: #6d4aff;
-  --amber: #e8590c;
-  --teal: #0f9f8f;
+  --violet: #7c3aed;
+  --amber: #ea580c;
+  --teal: #0d9488;
+  --lime: #65a30d;
+  --aurora: linear-gradient(120deg, var(--green), var(--teal) 55%, var(--lime));
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0b1020;
-  --bg-soft: #121833;
-  --paper: #121831;
-  --fg: #eceef6;
-  --muted: #a3a9bf;
-  --line: #232a48;
+  --bg: #06100b;
+  --bg-soft: #0b1a12;
+  --paper: #0e1f16;
+  --fg: #e9f5ee;
+  --muted: #9db5a7;
+  --line: #1c3326;
   --accent: #4ade80;
   --accent-ink: #86efac;
-  --accent-soft: #13261b;
+  --accent-soft: #12301f;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
   --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.35), 0 18px 40px rgba(0, 0, 0, 0.45);
   --green: #4ade80;
-  --violet: #9b85ff;
-  --amber: #ff9a5c;
-  --teal: #3fd4c2;
+  --violet: #a78bfa;
+  --amber: #fb923c;
+  --teal: #2dd4bf;
+  --lime: #a3e635;
 }
 
 :root[data-theme="light"] {
@@ -48,21 +51,22 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    --bg: #0b1020;
-    --bg-soft: #121833;
-    --paper: #121831;
-    --fg: #eceef6;
-    --muted: #a3a9bf;
-    --line: #232a48;
+    --bg: #06100b;
+    --bg-soft: #0b1a12;
+    --paper: #0e1f16;
+    --fg: #e9f5ee;
+    --muted: #9db5a7;
+    --line: #1c3326;
     --accent: #4ade80;
     --accent-ink: #86efac;
-    --accent-soft: #13261b;
+    --accent-soft: #12301f;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
     --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.35), 0 18px 40px rgba(0, 0, 0, 0.45);
     --green: #4ade80;
-    --violet: #9b85ff;
-    --amber: #ff9a5c;
-    --teal: #3fd4c2;
+    --violet: #a78bfa;
+    --amber: #fb923c;
+    --teal: #2dd4bf;
+    --lime: #a3e635;
   }
 }
 
@@ -737,18 +741,240 @@ a {
 }
 
 :root[data-theme="dark"] .project__link--primary {
-  color: #0b1020;
+  color: #06100b;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) .project__link--primary {
-    color: #0b1020;
+    color: #06100b;
   }
+}
+
+/* ——— Colour layer (1.8.2) ——— */
+::selection {
+  background: color-mix(in srgb, var(--green) 30%, transparent);
+}
+
+body {
+  background:
+    radial-gradient(1100px 620px at 105% -8%, color-mix(in srgb, var(--green) 13%, transparent), transparent 70%),
+    radial-gradient(900px 560px at -12% 38%, color-mix(in srgb, var(--teal) 9%, transparent), transparent 70%),
+    radial-gradient(800px 500px at 110% 85%, color-mix(in srgb, var(--lime) 8%, transparent), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+.site-header {
+  border-bottom-color: transparent;
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--green) 55%, transparent) 25%, color-mix(in srgb, var(--teal) 55%, transparent) 75%, transparent);
+}
+
+.site-title {
+  background: var(--aurora);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.site-title:hover {
+  color: transparent;
+  filter: brightness(1.15);
+}
+
+.site-nav a {
+  position: relative;
+  padding: 0.2rem 0;
+  transition: color 0.15s;
+}
+
+.site-nav a:hover {
+  color: var(--accent-ink);
+}
+
+/* Aurora behind the hero */
+.hero::before {
+  inset: -5rem -6vw auto auto;
+  width: min(860px, 100vw);
+  height: 600px;
+  background:
+    radial-gradient(closest-side at 62% 40%, color-mix(in srgb, var(--green) 55%, transparent), transparent 72%),
+    radial-gradient(closest-side at 30% 68%, color-mix(in srgb, var(--teal) 45%, transparent), transparent 72%),
+    radial-gradient(closest-side at 80% 78%, color-mix(in srgb, var(--lime) 40%, transparent), transparent 72%),
+    radial-gradient(closest-side at 22% 22%, color-mix(in srgb, var(--violet) 22%, transparent), transparent 72%);
+  filter: blur(30px);
+  opacity: 1;
+  animation: aurora 18s ease-in-out infinite alternate;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: -2rem -1.25rem 0;
+  z-index: -2;
+  background-image: radial-gradient(color-mix(in srgb, var(--fg) 14%, transparent) 1px, transparent 1.2px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 10%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 10%, transparent 75%);
+  pointer-events: none;
+}
+
+@keyframes aurora {
+  0% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  50% { transform: translate3d(-4%, 3%, 0) scale(1.06) rotate(4deg); }
+  100% { transform: translate3d(3%, -2%, 0) scale(0.97) rotate(-3deg); }
+}
+
+.hero__name {
+  background: linear-gradient(100deg, var(--fg) 0%, var(--fg) 12%, var(--green) 48%, var(--teal) 78%, var(--lime) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.08em;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.chip {
+  background: color-mix(in srgb, var(--paper) 78%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: transform 0.15s, border-color 0.15s, background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.chip:hover {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  box-shadow: 0 10px 28px -10px color-mix(in srgb, var(--green) 60%, transparent);
+}
+
+/* Section titles get a small aurora gem */
+.section__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.section__title::before {
+  content: "";
+  flex: none;
+  width: 0.62em;
+  height: 0.62em;
+  border-radius: 0.2em;
+  background: var(--aurora);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--green) 55%, transparent);
+  transform: rotate(45deg) scale(0.8);
+}
+
+/* Project cards: tinted by their own colour */
+.project {
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--tone) 14%, var(--paper)), var(--paper) 60%);
+  border-color: color-mix(in srgb, var(--tone) 22%, var(--line));
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.project::after {
+  inset: auto -35% -55% auto;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--tone) 26%, transparent), transparent);
+}
+
+.project:hover {
+  border-color: color-mix(in srgb, var(--tone) 55%, var(--line));
+  box-shadow: var(--shadow), 0 24px 60px -24px color-mix(in srgb, var(--tone) 70%, transparent);
+}
+
+.project__media {
+  border-bottom-color: color-mix(in srgb, var(--tone) 25%, var(--line));
+}
+
+.project__link--primary {
+  background: linear-gradient(135deg, var(--tone), color-mix(in srgb, var(--tone) 65%, var(--teal)));
+  border-color: transparent;
+}
+
+.project__link--primary:hover {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--tone) 85%, #000), color-mix(in srgb, var(--tone) 55%, var(--teal)));
+}
+
+.project--amber .project__link--primary {
+  background: linear-gradient(135deg, var(--amber), color-mix(in srgb, var(--amber) 70%, #e11d48));
+}
+
+.project--violet .project__link--primary {
+  background: linear-gradient(135deg, var(--violet), color-mix(in srgb, var(--violet) 65%, #ec4899));
+}
+
+.empty {
+  border-color: color-mix(in srgb, var(--green) 35%, var(--line));
+  background: color-mix(in srgb, var(--accent-soft) 55%, transparent);
+}
+
+/* Recipes: warm tone, coloured glow on hover */
+.recipe-grid {
+  --tone: var(--amber);
+}
+
+.recipe__link {
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.recipe__link:hover {
+  border-color: color-mix(in srgb, var(--tone) 50%, var(--line));
+  box-shadow: var(--shadow), 0 22px 50px -24px color-mix(in srgb, var(--tone) 70%, transparent);
+}
+
+.recipe__link:hover .recipe__title {
+  color: var(--tone);
+}
+
+.recipe__media {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--amber) 22%, var(--bg-soft)), color-mix(in srgb, var(--lime) 18%, var(--bg-soft)));
+}
+
+.recipe__meta {
+  color: color-mix(in srgb, var(--tone) 70%, var(--muted));
+  font-weight: 500;
+}
+
+/* Footer: deep green band */
+.site-footer {
+  position: relative;
+  border-top: 0;
+  background:
+    radial-gradient(700px 300px at 85% 0%, color-mix(in srgb, var(--green) 16%, transparent), transparent 70%),
+    linear-gradient(180deg, var(--bg-soft), color-mix(in srgb, var(--green) 10%, var(--bg-soft)));
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--green) 55%, transparent), color-mix(in srgb, var(--teal) 55%, transparent), transparent);
+}
+
+.site-footer a:hover {
+  color: var(--accent-ink);
+}
+
+.blogger-post {
+  border-color: color-mix(in srgb, var(--green) 18%, var(--line));
 }
 
 @media (max-width: 640px) {
   .site-header {
-    position: static;
+    position: relative;
   }
   .site-header__inner {
     column-gap: 0.5rem;
@@ -780,5 +1006,6 @@ a {
   *::before,
   *::after {
     transition: none !important;
+    animation: none !important;
   }
 }
