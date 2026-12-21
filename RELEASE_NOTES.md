@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.9.0 — 2026-12-21
+
+### Added
+
+- **Om meg-side** på `/om/` og `/en/about/`, med en kort liste over foredrag. Lenket fra menyen («Om meg» / «About») og lagt i sitemap. Ny layout `layouts/page.njk` for enkle tekstsider (smal tekstkolonne).
+
+### Changed
+
+- Bunnteksten ligger alltid nederst i vinduet, også på korte sider. Menyen på mobil er litt tettere.
+
+Build: `npm run build` (unchanged).
+
 ## 1.8.1 — 2026-12-21
 
 ### Changed

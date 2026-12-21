@@ -78,6 +78,9 @@ html {
 body {
   margin: 0;
   overflow-x: clip;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font-body);
@@ -257,6 +260,16 @@ a {
   max-width: var(--max);
   margin: 0 auto;
   padding: 1.5rem 1.25rem 4rem;
+}
+
+.site-main {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+.page .post__body,
+.page .post__header {
+  max-width: 42rem;
 }
 
 /* ——— Hero ——— */
@@ -769,6 +782,8 @@ a {
   .site-nav {
     order: 2;
     width: 100%;
+    column-gap: 0.85rem;
+    font-size: 0.88rem;
   }
 }
 

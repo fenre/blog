@@ -13,6 +13,14 @@ eleventyExcludeFromCollections: true
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>{{ '/om/' | fullSiteUrl(metadata.siteUrl) }}</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>{{ '/en/about/' | fullSiteUrl(metadata.siteUrl) }}</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>{{ '/feed.xml' | fullSiteUrl(metadata.siteUrl) }}</loc>
     <changefreq>daily</changefreq>
   </url>
