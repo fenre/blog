@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.7.1 — 2026-12-21
+
+### Changed
+
+- **Fargene tilbake.** Utseendet fra 1.6.0 er gjeninnført: fargeglød bak toppen, stort navn, lenkene som knapper, én farge per prosjektkort (overskrift, ikon og hovedknapp), skygger og løft ved hover, også på oppskriftskortene. Den nøkterne teksten fra 1.6.1 beholdes: ingen «Hei, jeg er», ingen undertekster under seksjonene, kort intro. Bildene fra 1.7.0 er tilpasset kortets marg.
+
+Build: `npm run build` (unchanged).
+
 ## 1.7.0 — 2026-12-20
 
 ### Added
