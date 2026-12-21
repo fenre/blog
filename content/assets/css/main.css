@@ -184,7 +184,9 @@ a {
   font-weight: 600;
   color: var(--fg);
   text-decoration: none;
-  padding: 0.35rem 0.75rem;
+  justify-content: center;
+  height: 2.1rem;
+  padding: 0 0.6rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--paper);
@@ -239,6 +241,15 @@ a {
 
 :root[data-theme="dark"] .theme-toggle__sun {
   display: block;
+}
+
+.lang-switch__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* ——— Main ——— */
@@ -769,16 +780,5 @@ a {
   *::before,
   *::after {
     transition: none !important;
-  }
-}
-
-@media (max-width: 380px) {
-  .lang-switch__label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
   }
 }

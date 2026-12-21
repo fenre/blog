@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.8.1 — 2026-12-21
+
+### Changed
+
+- **Språkvelgeren viser bare flagget.** Teksten («English» / «Norsk») er skjult visuelt, men står fortsatt for skjermlesere, og `title` viser den ved hover.
+
+Build: `npm run build` (unchanged).
+
 ## 1.8.0 — 2026-12-21
 
 ### Added
