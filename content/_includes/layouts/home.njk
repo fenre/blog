@@ -17,7 +17,7 @@ layout: layouts/base.njk
   </ul>
 </section>
 
-<section class="section" id="{{ 'projects' if loc == 'en' else 'prosjekter' }}" aria-labelledby="projects-heading">
+<section class="section section--band" id="{{ 'projects' if loc == 'en' else 'prosjekter' }}" aria-labelledby="projects-heading">
   <header class="section__header">
     <h2 class="section__title" id="projects-heading">{{ t.projectsHeading }}</h2>
   </header>
@@ -60,7 +60,7 @@ layout: layouts/base.njk
   {% endif %}
 </section>
 
-<section class="section" id="{{ 'recipes' if loc == 'en' else 'oppskrifter' }}" aria-labelledby="recipes-heading">
+<section class="section section--band" id="{{ 'recipes' if loc == 'en' else 'oppskrifter' }}" aria-labelledby="recipes-heading">
   <header class="section__header">
     <h2 class="section__title" id="recipes-heading">{{ t.recipesHeading }}</h2>
   </header>

@@ -746,6 +746,88 @@ a {
   }
 }
 
+/* ——— Colour bands and hard colour edges (1.8.2) ——— */
+.hero::before {
+  display: none;
+}
+
+.section {
+  padding-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+.section--band {
+  background: var(--band);
+  box-shadow: 0 0 0 100vmax var(--band);
+  clip-path: inset(0 -100vmax);
+}
+
+[aria-labelledby="projects-heading"] {
+  --band: color-mix(in srgb, var(--green) 13%, var(--bg));
+}
+
+[aria-labelledby="recipes-heading"] {
+  --band: color-mix(in srgb, var(--amber) 11%, var(--bg));
+}
+
+[aria-labelledby="projects-heading"] .section__title {
+  color: var(--accent-ink);
+}
+
+[aria-labelledby="recipes-heading"] .section__title {
+  color: var(--amber);
+}
+
+.site-main:has(> .section--band:last-child) {
+  padding-bottom: 0;
+}
+
+/* Cards: dark edge and a hard shadow in the card's colour */
+.project,
+.recipe__link {
+  border: 2px solid var(--fg);
+  border-radius: 12px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.project {
+  box-shadow: 6px 6px 0 var(--tone);
+}
+
+.project::after {
+  display: none;
+}
+
+.project__media,
+.recipe__media {
+  border-bottom: 2px solid var(--fg);
+}
+
+.project:hover,
+.recipe__link:hover {
+  transform: translate(-2px, -2px);
+}
+
+.project:hover {
+  box-shadow: 8px 8px 0 var(--tone);
+}
+
+.recipe:nth-child(3n + 1) { --tone: var(--green); }
+.recipe:nth-child(3n + 2) { --tone: var(--amber); }
+.recipe:nth-child(3n + 3) { --tone: var(--violet); }
+
+.recipe__link {
+  box-shadow: 5px 5px 0 var(--tone);
+}
+
+.recipe__link:hover {
+  box-shadow: 7px 7px 0 var(--tone);
+}
+
+.recipe__meta {
+  color: var(--amber);
+  font-weight: 600;
+}
+
 @media (max-width: 640px) {
   .site-header {
     position: static;
@@ -780,5 +862,9 @@ a {
   *::before,
   *::after {
     transition: none !important;
+  }
+  .project:hover,
+  .recipe__link:hover {
+    transform: none;
   }
 }

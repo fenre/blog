@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.8.2 — 2026-12-21
+
+### Changed
+
+- **Fargede bånd og harde fargekanter.** Prosjektene ligger på et lysegrønt bånd og oppskriftene på et ferskenfarget, over hele bredden; overskriften har båndets farge. Prosjekt- og oppskriftskortene har mørk kant og en hard skygge i kortets farge (prosjektets egen farge; oppskriftene grønn, oransje og fiolett etter tur). Den uskarpe gløden bak heroen er fjernet. Ny klasse `section--band` i `home.njk`.
+
+Build: `npm run build` (unchanged).
+
 ## 1.8.1 — 2026-12-21
 
 ### Changed
