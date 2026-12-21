@@ -7,6 +7,7 @@ All notable changes to this project are documented here. Versions follow the sit
 ### Changed
 
 - **Fargene tilbake.** Utseendet fra 1.6.0 er gjeninnført: fargeglød bak toppen, stort navn, lenkene som knapper, én farge per prosjektkort (overskrift, ikon og hovedknapp), skygger og løft ved hover, også på oppskriftskortene. Den nøkterne teksten fra 1.6.1 beholdes: ingen «Hei, jeg er», ingen undertekster under seksjonene, kort intro. Bildene fra 1.7.0 er tilpasset kortets marg.
+- **Strammere tekst.** Kortere og mer presis intro og prosjektbeskrivelser på begge språk.
 
 Build: `npm run build` (unchanged).
 

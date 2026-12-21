@@ -6,12 +6,12 @@
     "accent": "violet",
     "no": {
       "kicker": "Katalog",
-      "text": "En åpen katalog med overvåkings-use caser for Splunk, ordnet etter teknologiområde, med SPL og forklaring.",
+      "text": "En åpen katalog med use caser for overvåking i Splunk. Hver use case har ferdig SPL og en forklaring på hva den gjør.",
       "imageAlt": "Skjermbilde av katalogens dashbord"
     },
     "en": {
       "kicker": "Catalogue",
-      "text": "An open catalogue of monitoring use cases for Splunk, organised by technology area, with SPL and explanations.",
+      "text": "An open catalogue of monitoring use cases for Splunk. Each one comes with ready-made SPL and an explanation of what it does.",
       "imageAlt": "Screenshot of the catalogue dashboard"
     },
     "links": [
@@ -33,12 +33,12 @@
     "accent": "amber",
     "no": {
       "kicker": "Spill",
-      "text": "Et escape room med Die Hard-tema, der oppgavene løses med SPL mot syntetiske logger.",
+      "text": "Et escape room med Die Hard-tema. Du løser gåtene med SPL mot syntetiske logger.",
       "imageAlt": "Startskjermen til Nakatomi Plaza: Vault Heist"
     },
     "en": {
       "kicker": "Game",
-      "text": "An escape room with a Die Hard theme, where the puzzles are solved with SPL against synthetic logs.",
+      "text": "A Die Hard-themed escape room. You solve the puzzles with SPL against synthetic logs.",
       "imageAlt": "Title screen of Nakatomi Plaza: Vault Heist"
     },
     "links": [
