@@ -27,7 +27,8 @@
     "linkSite": "Åpne",
     "linkCode": "Kildekode",
     "linkPlay": "Spill nå",
-    "footerNote": "Personlige prosjekter, uten tilknytning til noen arbeidsgiver. Splunk og Cisco er varemerker for sine eiere."
+    "footerNote": "Personlige prosjekter, uten tilknytning til noen arbeidsgiver. Splunk og Cisco er varemerker for sine eiere.",
+    "themeToggle": "Bytt mellom lyst og mørkt tema"
   },
   "en": {
     "navPosts": "Home",
@@ -57,6 +58,7 @@
     "linkSite": "Open",
     "linkCode": "Source",
     "linkPlay": "Play now",
-    "footerNote": "Personal projects, not affiliated with any employer. Splunk and Cisco are trademarks of their respective owners."
+    "footerNote": "Personal projects, not affiliated with any employer. Splunk and Cisco are trademarks of their respective owners.",
+    "themeToggle": "Switch between light and dark theme"
   }
 }
