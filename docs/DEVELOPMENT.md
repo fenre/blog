@@ -28,6 +28,7 @@ See [GITHUB_PAGES.md](GITHUB_PAGES.md) for Pages settings and troubleshooting.
 | `content/en/index.md` | English home at **`/en/`**. |
 | `content/_data/i18n.json` | UI strings for **no** / **en** (nav, footer, language switch labels). |
 | `content/_data/projects.json` | Projects shown on the home page: name, icon, accent colour, Norwegian and English text, and links (`site`, `play`, `code`). Add a project here; no template change needed. |
+| `content/_includes/layouts/base.njk` (theme) | Light/dark theme: an inline script in `<head>` sets `data-theme` on `<html>` from `localStorage.theme` or the system setting; the `.theme-toggle` button flips it. CSS colour tokens live under `:root[data-theme="dark"]`, with a `prefers-color-scheme` fallback for `:root:not([data-theme])` (no JavaScript). |
 | `content/_includes/partials/` | Inline SVG: language-switch flags and `icons.njk` (project, GitHub, X, RSS icons). |
 | `content/posts/<slug>/index.md` | **Norwegian** post body and front matter; URL `/posts/<slug>/`. |
 | `content/posts/<slug>/index.en.md` | **English** translation; URL `/en/posts/<slug>/`. |

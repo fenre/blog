@@ -23,8 +23,31 @@
   --teal: #0f9f8f;
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --bg-soft: #121833;
+  --paper: #121831;
+  --fg: #eceef6;
+  --muted: #a3a9bf;
+  --line: #232a48;
+  --accent: #4ade80;
+  --accent-ink: #86efac;
+  --accent-soft: #13261b;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+  --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.35), 0 18px 40px rgba(0, 0, 0, 0.45);
+  --green: #4ade80;
+  --violet: #9b85ff;
+  --amber: #ff9a5c;
+  --teal: #3fd4c2;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --bg: #0b1020;
     --bg-soft: #121833;
     --paper: #121831;
@@ -54,6 +77,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font-body);
@@ -177,6 +201,44 @@ a {
   flex-shrink: 0;
   border-radius: 2px;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.theme-toggle {
+  order: 3;
+  display: inline-grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--fg);
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.theme-toggle[hidden] {
+  display: none;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.theme-toggle__sun,
+:root[data-theme="dark"] .theme-toggle__moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle__sun {
+  display: block;
 }
 
 /* ——— Main ——— */
@@ -663,8 +725,12 @@ a {
   color: var(--fg);
 }
 
+:root[data-theme="dark"] .project__link--primary {
+  color: #0b1020;
+}
+
 @media (prefers-color-scheme: dark) {
-  .project__link--primary {
+  :root:not([data-theme]) .project__link--primary {
     color: #0b1020;
   }
 }
@@ -672,6 +738,9 @@ a {
 @media (max-width: 640px) {
   .site-header {
     position: static;
+  }
+  .site-header__inner {
+    column-gap: 0.5rem;
   }
   .site-header__right {
     display: contents;
@@ -682,6 +751,9 @@ a {
   .lang-switch {
     order: 1;
     margin-left: auto;
+  }
+  .theme-toggle {
+    order: 1;
   }
   .site-nav {
     order: 2;
@@ -697,5 +769,16 @@ a {
   *::before,
   *::after {
     transition: none !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .lang-switch__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }

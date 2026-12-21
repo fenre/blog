@@ -2,6 +2,19 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.8.0 — 2026-12-21
+
+### Added
+
+- **Knapp for lyst og mørkt tema** i toppen, ved siden av språkvelgeren. Valget huskes i `localStorage` (`theme`); uten valg følger siden systemets innstilling. Et lite skript i `<head>` setter `data-theme` på `<html>` før siden tegnes, så den ikke blinker. Uten JavaScript er knappen skjult og systemets innstilling gjelder.
+
+### Fixed
+
+- **Vannrett rullefelt** på brede skjermer: gløden bak toppen stakk ut til høyre. `overflow-x: clip` på `body`.
+- **Toppen på mobil** holder seg på én linje; under 380 px vises bare flagget i språkvelgeren.
+
+Build: `npm run build` (unchanged).
+
 ## 1.7.1 — 2026-12-21
 
 ### Changed
