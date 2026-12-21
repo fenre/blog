@@ -756,9 +756,18 @@ a {
 }
 
 .section--band {
-  background: var(--band);
-  box-shadow: 0 0 0 100vmax var(--band);
-  clip-path: inset(0 -100vmax);
+  position: relative;
+  isolation: isolate;
+}
+
+/* Full-width band that fades in and out instead of hard edges */
+.section--band::before {
+  content: "";
+  position: absolute;
+  inset: -3rem calc(50% - 50vw);
+  z-index: -1;
+  background: linear-gradient(180deg, transparent, var(--band) 5rem, var(--band) calc(100% - 5rem), transparent);
+  pointer-events: none;
 }
 
 [aria-labelledby="projects-heading"] {
@@ -775,10 +784,6 @@ a {
 
 [aria-labelledby="recipes-heading"] .section__title {
   color: var(--amber);
-}
-
-.site-main:has(> .section--band:last-child) {
-  padding-bottom: 0;
 }
 
 /* Cards: dark edge and a hard shadow in the card's colour */
