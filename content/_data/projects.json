@@ -3,7 +3,7 @@
     "id": "use-case-library",
     "name": "Splunk Use Case Library",
     "icon": "catalog",
-    "accent": "violet",
+    "accent": "green",
     "no": {
       "kicker": "Katalog",
       "text": "En åpen katalog med use caser for overvåking i Splunk. Hver use case har ferdig SPL og en forklaring på hva den gjør.",
@@ -57,7 +57,7 @@
     "id": "skills",
     "name": "Agent Skills",
     "icon": "spark",
-    "accent": "teal",
+    "accent": "violet",
     "no": {
       "kicker": "AI-agenter",
       "text": "Skills for AI-agenter som Claude Code og Cursor, mest om Splunk og Cisco. Bygger delvis på splunk-cisco-skills av @chambear2809.",
