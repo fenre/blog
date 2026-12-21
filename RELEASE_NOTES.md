@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Versions follow the site version in `package.json`.
 
+## 1.8.3 — 2026-12-21
+
+### Changed
+
+- **Myke overganger på fargebåndene.** Båndene bak prosjektene og oppskriftene tones inn og ut med en gradient i stedet for harde kanter (`.section--band::before`).
+
+Build: `npm run build` (unchanged).
+
 ## 1.8.2 — 2026-12-21
 
 ### Changed
