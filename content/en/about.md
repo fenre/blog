@@ -16,9 +16,5 @@ I work as a PTM and Solutions Engineer for Splunk.
 
 I specialize in the field of IoT and OT. My main focus is making data available and understandable for those who needs it most.
 
-## Talks and events
-
-- **Nordic Splunk User Conference**, Vantaa near Helsinki, 20–21 January 2027: co-organiser, opening and closing the conference.
-- **Stavanger Splunk User Group**, June 2026: AI and MCP with Splunk.
 
 Feel free to get in touch on [LinkedIn](https://www.linkedin.com/in/fsudmann/).

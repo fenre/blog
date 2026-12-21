@@ -26,9 +26,5 @@ Jeg liker å samle folk, så de kan jobbe sammen og lære av hverandre. Jeg tror
 
 Jeg synger i mannskoret Canentes, og har tatt fram kornetten igjen. Jeg lager et 2D-eventyrspill i Godot, og tegner til det på et skråbord i eik som sto på ønskelista i over ti år før jeg endelig snekret det. Jeg brygger øl og lager mye mat. Oppskriftene her er de vi faktisk bruker hjemme.
 
-## Foredrag og arrangementer
-
-- **Nordic Splunk User Conference**, Vantaa ved Helsingfors, 20.–21. januar 2027: medarrangør, åpner og avslutter konferansen.
-- **Stavanger Splunk User Group**, juni 2026: AI og MCP mot Splunk.
 
 Ta gjerne kontakt på [LinkedIn](https://www.linkedin.com/in/fsudmann/).

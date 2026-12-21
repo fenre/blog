@@ -6,7 +6,7 @@ All notable changes to this project are documented here. Versions follow the sit
 
 ### Added
 
-- **Om meg-side** på `/om/` og `/en/about/`, med en kort liste over foredrag. Lenket fra menyen («Om meg» / «About») og lagt i sitemap. Ny layout `layouts/page.njk` for enkle tekstsider (smal tekstkolonne).
+- **Om meg-side** på `/om/` og `/en/about/`. Lenket fra menyen («Om meg» / «About») og lagt i sitemap. Ny layout `layouts/page.njk` for enkle tekstsider (smal tekstkolonne).
 
 ### Changed
 
