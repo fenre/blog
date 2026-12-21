@@ -71,6 +71,7 @@
         <a href="{% if loc == 'no' %}{{ '/' | url }}{% else %}{{ '/en/' | url }}{% endif %}#{{ 'blog' if loc == 'en' else 'blogg' }}">{{ t.navBlog }}</a>
         <a href="{% if loc == 'no' %}{{ '/' | url }}{% else %}{{ '/en/' | url }}{% endif %}#{{ 'recipes' if loc == 'en' else 'oppskrifter' }}">{{ t.navRecipes }}</a>
         <a href="https://hhogh.no/">{{ t.navBrew }}</a>
+        <a href="{{ ('/en/about/' if loc == 'en' else '/om/') | url }}">{{ t.navAbout }}</a>
       </nav>
     </div>
     </div>
